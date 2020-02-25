@@ -23,7 +23,7 @@
             1. [[no-unix-double-ampersand]]
             1. [[no-unix-single-ampersand]]
     1. [[Best practices]]
-1. [[The scriptlint CLI]]
+1. The scriptlint CLI
     1. [[Installation]]
     1. [[Usage]]
     1. [[Configuration]]
