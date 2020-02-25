@@ -13,7 +13,7 @@
              1. [mandatory-dev](https://github.com/peerigon/scriptlint/wiki/The-scriptlint-%22standard%22#mandatory-start-mandatory-dev-and-mandatory-test)
              1. [mandatory-test](https://github.com/peerigon/scriptlint/wiki/The-scriptlint-%22standard%22#mandatory-start-mandatory-dev-and-mandatory-test)
              1. [no-default-test](https://github.com/peerigon/scriptlint/wiki/The-scriptlint-%22standard%22#mandatory-start-mandatory-dev-and-mandatory-test)
-        1. [[Strict rules]]
+        1. Strict rules
             1. [[uses-allowed-namespace]]
             1. [[alphabetic-order]]
             1. [[natural-order]]
