@@ -10,10 +10,18 @@ Using `&&` as a way of serializing commands is a *nix bash idiom. It will not wo
 
 ```
 {
-    "build": "npm run build:clean && npm run build:ts"
+    "build": "npm run build:clean && npm run build:ts" 🚨
 }
 ```
 
 yields
 
 `Use of unix double ampersand (&&) in script 'build' is not allowed, consider using npm-run-all/run-s (no-unix-double-ampersand)`
+
+Use [npm-run-all](https://www.npmjs.com/package/npm-run-all):
+
+```
+{
+    "build": "run-s build: build:ts" 🟢
+}
+```
