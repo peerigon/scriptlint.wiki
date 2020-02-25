@@ -4,10 +4,10 @@ This rule is fixable ✓
 
 ## Why?/How?/Examples
 
-Alphabetically ordered lists make it easier to find a specific script. Look at this project's scripts and it becomes obvious:
+Alphabetically ordered lists make it easier to find a specific script, especially for bigger amounts of scripts. Look at this project's scripts (at the time of writing) and it becomes obvious:
 
 ```
-  "scripts": {
+{
     "build": "run-s build:clean build:scripts build:chmod",
     "build:chmod": "chmod +x ./dist/cli.js",
     "build:clean": "rimraf ./dist",
@@ -32,7 +32,7 @@ Alphabetically ordered lists make it easier to find a specific script. Look at t
     "test:unit:ci": "jest --runInBand --coverage",
     "test:update": "jest -u",
     "test:watch": "jest --watch --coverage"
-  },
+}
 ```
 
 This rule's autofix will order the scripts alphabetically before saving the `package.json`.
