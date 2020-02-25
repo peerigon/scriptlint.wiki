@@ -4,36 +4,38 @@
 ***
 
 1. [Motivation](#motivation)
-1. ["standard" tl;dr](#tldr)
-1. [The "standard"](#todo)
-    1. [enforceable via the `scriptlint` CLI](#todo)	
-       1. [minimum rules](#todo)
-		     1. [`mandatory-start`](#todo)
-		     1. [`mandatory-dev`](#todo)
-		     1. [`mandatory-test`](#todo)
-		     1. [`no-default-test`](#todo)
-	    1. [strict rules](#todo)
-	        1. [`uses-allowed-namespace`](#todo)
-	        1. [`alphabetic-order`](#todo)
-	        1. [`natural-order`](#todo)
-	        1. [`correct-casing`](#todo)
-	        1. [`no-aliases`](#todo)
-	        1. [`prepost-trigger-defined`](#todo)
-	        1. [`no-unix-double-ampersand`](#todo)
-	        1. [`no-unix-single-ampersand`](#todo)
-    1. [best practices](#todo)
-1. [`scriptlint` CLI](#`scriptlint`-cli)
-    1. [installation](#todo)
-        1. [as a `devDependency`](#todo)
-        1. [global use](#todo)
-        1. [updates](#todo)
-    1. [usage](#todo)
-    1. [configuration](#todo)
-    1. [extending](#todo)
-1. [`scriptlint` JavaScript module](#todo)
-    1. [installation](#todo)
-    1. [usage](#todo)
-1. [contributing to scriptlint](#todo)
+1. [The scriptlint "standard" tl;dr](#tldr)
+1. [[The scriptlint "standard"]]
+    1. [[Rules enforceable via the scriptlint CLI]]
+       1. [[Minimum rules]]
+             1. [[mandatory-start]]
+             1. [[mandatory-dev]]
+             1. [[mandatory-test]]
+             1. [[no-default-test]]
+        1. [[Strict rules]]
+            1. [[uses-allowed-namespace]]
+            1. [[alphabetic-order]]
+            1. [[natural-order]]
+            1. [[correct-casing]]
+            1. [[no-aliases]]
+            1. [[prepost-trigger-defined]]
+            1. [[no-unix-double-ampersand]]
+            1. [[no-unix-single-ampersand]]
+    1. [[Best practices]]
+1. [The scriptlint CLI](#scriptlint-cli)
+    1. [[Installation]]
+        1. [[As a devDependency]]
+        1. [[Global usage]]
+        1. [[Updating]]
+    1. [[Usage]]
+    1. [[Configuration]]
+    1. [[Extending]]
+    1. [[Use as a JavaScript module]]
+        1. [[installation]]
+        1. [[Usage]]
+1. [[Contributing to scriptlint]]
+    1. [[Issues]]
+    1. [[Releases]]
 
 ***
 
