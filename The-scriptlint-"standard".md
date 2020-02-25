@@ -6,7 +6,7 @@ Additionally we have a set of best practices, documented here, but not enforced 
 
 They represent the bare minimum of what we expect from any `"scripts"` section:
 
-### [mandatory-start](Minimum-rules#mandatory-start), [mandatory-dev](Minimum-rules#mandatory-dev) and [mandatory-test](Minimum-rules#mandatory-test)
+### mandatory-start, mandatory-dev and mandatory-test
 Every package.json has to have at least these 3 scripts:
 
 ```json
@@ -20,7 +20,7 @@ Every package.json has to have at least these 3 scripts:
 ```
 **Note:** if you have a project, where having for example a `start` script doesn't make sense, feel free to alias it to something else like `dev` or you keep it as a stub, for example `"start": "echo \"start what?\""`.
 
-### [no-default-test](Minimum-rules#no-default-test)
+### no-default-test
 
 This is the default test from `npm init`:
 
@@ -36,13 +36,13 @@ You should not leave that in your scripts. Usually, any project has at least one
 
 ## Strict rules
 
-1. [uses-allowed-namespace](Strict-rules#uses-allowed-namespace)
-1. [alphabetic-order](Strict-rules#alphabetic-order)
-1. [natural-order](Strict-rules#natural-order)
-1. [correct-casing](Strict-rules#correct-casing)
-1. [no-aliases](Strict-rules#no-aliases)
-1. [prepost-trigger-defined](Strict-rules#prepost-trigger-defined)
-1. [no-unix-double-ampersand](Strict-rules#no-unix-double-ampersand)
-1. [no-unix-single-ampersand](Strict-rules#no-unix-single-ampersand)
+1. [[uses-allowed-namespace]]
+1. [[alphabetic-order]]
+1. [[natural-order]]
+1. [[correct-casing]]
+1. [[no-aliases]]
+1. [[prepost-trigger-defined]]
+1. [[no-unix-double-ampersand]]
+1. [[no-unix-single-ampersand]]
 
 ## [[Best practices]]
