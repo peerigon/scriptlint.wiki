@@ -1,10 +1,12 @@
-## Preface
+# uses-allowed-namespace
 
-Remember, names of `package.json` scripts …
-- are case sensitive
-- use `pre` and `post` as a trigger prefix
+This rule is fixable ✓
 
-## What is a namespace
+## Why?
+
+Using namespaced script names improves readability and makes purposes more obvious.
+
+### What is a namespace?
 
 Namespace means, that scripts that belong together should be prefixed with a common name. We use `:` as a namespace seperator, like this:
 
@@ -16,16 +18,18 @@ Such names can be arbitrarily long, but it is rare to see more than 3 levels.
 
 Of course you can use hooks triggered by such scripts:
 
-```
+```json
 {
     "build:css": "...",
     "prebuild:css": "...",
 }
 ```
 
-## Categories
+scriptlint predefines a few namespaces, we call these categories:
 
-To better signify, what category a script belongs to, prefix it with one of these categories:
+### Categories
+
+To better signify, what purpose a script has, prefix it with one of these categories:
 
 - `build`
 - `dev`
@@ -36,22 +40,34 @@ To better signify, what category a script belongs to, prefix it with one of thes
 - `start`
 - `test`
 
-So for example if you want to name a script that runs your unit tests: `test:unit`. `eslint` would be called from `format:lint`.
+So for example a script that runs unit tests should be called `test:unit`.
 
-**Of course category names themselves can (sometimes must) be script names!** For example `build` or `test`. In those cases they often serve as a sequence of subscripts, like here:
-
-
-```
-"scripts": {
-    ...
-    "test": "npm run test:unit && npm run test:lint",
-    "test:unit": "...",
-    "test:lint": "...",
-    ...
-  },
-```
-This is great practice!
+**Of course category names themselves can (sometimes must) be script names!** For example `build` or `test`. In those cases they often serve as [[subscripts|no-unix-double-ampersand]] (use [npm-run-all](https://www.npmjs.com/package/npm-run-all) or similar!) – this is great practice!
 
 You can also use more then one cateogry and/or subcategory. This is rare, but sometimes something like `test:unit:watch:all` comes in handy.
 
 Anything that doesn't fit in these categories can go in `other`.
+
+#### Examples
+```
+{
+    "test:unit": "jest",
+    "test:coverage": "jest --coverage",
+    "test:lint": "eslint ./src",
+    
+    "format": "run-s format:eslint format:prettier",
+    "format:eslint": "eslint ./src --fix",
+    "format:prettier": "prettier --write src/*.js",
+    
+    "build": "run-s build:clean build:ts",
+    "build:clean": "rimraf ./dist",
+    "build:ts": "tsc -p tsconfig.json",
+    
+    "other:selfupdate": "updtr",
+    …
+}
+```
+
+### Fixing
+
+This rule's autofix will prepend every script without a category with `other:`.
