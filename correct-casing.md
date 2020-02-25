@@ -2,7 +2,7 @@
 
 This rule is not fixable ✖︎
 
-## Why?
+## Why/how?/Examples
 
 Consistently use `camelCase`! Since npm does it, we should do it as well:
 
@@ -10,3 +10,6 @@ Consistently use `camelCase`! Since npm does it, we should do it as well:
 - `test:unit:watchAll` ✔︎
 - `test-unit` ✖︎
 - `lint_fix` ✖︎
+
+## Examples
+
