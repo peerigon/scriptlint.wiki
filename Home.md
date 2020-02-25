@@ -7,8 +7,8 @@
 1. [Motivation](#motivation)
 1. [The scriptlint "standard" tl;dr](#tldr)
 1. [[The scriptlint "standard"]]
-    1.[Rules enforceable via the scriptlint CLI
-       1. [[Minimum rules]]
+    1. Rules enforceable via the scriptlint CLI
+       1. [Minimum rules](https://github.com/peerigon/scriptlint/wiki/The-scriptlint-%22standard%22#minimum-rules)
              1. [mandatory-start](Minimum-rules#mandatory-start)
              1. [mandatory-dev](Minimum-rules#mandatory-dev)
              1. [mandatory-test](Minimum-rules#mandatory-test)
