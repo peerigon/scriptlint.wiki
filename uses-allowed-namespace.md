@@ -6,6 +6,8 @@ This rule is fixable ✓
 
 Using namespaced script names improves readability and makes purposes more obvious.
 
+## How?
+
 ### What is a namespace?
 
 Namespace means, that scripts that belong together should be prefixed with a common name. We use `:` as a namespace seperator, like this:
@@ -48,7 +50,7 @@ You can also use more then one cateogry and/or subcategory. This is rare, but so
 
 Anything that doesn't fit in these categories can go in `other`.
 
-#### Examples
+## Examples
 ```
 {
     "test:unit": "jest",
@@ -68,6 +70,6 @@ Anything that doesn't fit in these categories can go in `other`.
 }
 ```
 
-### Fixing
+## Fixing
 
 This rule's autofix will prepend every script without a category with `other:`.
