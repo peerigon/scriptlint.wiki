@@ -9,19 +9,19 @@
 1. [[The scriptlint "standard"]]
     1. Rules enforceable via the scriptlint CLI
        1. [Minimum rules](https://github.com/peerigon/scriptlint/wiki/The-scriptlint-%22standard%22#minimum-rules)
-             1. [mandatory-start](Minimum-rules#mandatory-start)
-             1. [mandatory-dev](Minimum-rules#mandatory-dev)
-             1. [mandatory-test](Minimum-rules#mandatory-test)
-             1. [no-default-test](Minimum-rules#no-default-test)
+             1. [mandatory-start](https://github.com/peerigon/scriptlint/wiki/The-scriptlint-%22standard%22#mandatory-start-mandatory-dev-and-mandatory-test)
+             1. [mandatory-dev](https://github.com/peerigon/scriptlint/wiki/The-scriptlint-%22standard%22#mandatory-start-mandatory-dev-and-mandatory-test)
+             1. [mandatory-test](https://github.com/peerigon/scriptlint/wiki/The-scriptlint-%22standard%22#mandatory-start-mandatory-dev-and-mandatory-test)
+             1. [no-default-test](https://github.com/peerigon/scriptlint/wiki/The-scriptlint-%22standard%22#mandatory-start-mandatory-dev-and-mandatory-test)
         1. [[Strict rules]]
-            1. [uses-allowed-namespace](Strict-rules#uses-allowed-namespace)
-            1. [alphabetic-order](Strict-rules#alphabetic-order)
-            1. [natural-order](Strict-rules#natural-order)
-            1. [correct-casing](Strict-rules#correct-casing)
-            1. [no-aliases](Strict-rules#no-aliases)
-            1. [prepost-trigger-defined](Strict-rules#prepost-trigger-defined)
-            1. [no-unix-double-ampersand](Strict-rules#no-unix-double-ampersand)
-            1. [no-unix-single-ampersand](Strict-rules#no-unix-single-ampersand)
+            1. [[uses-allowed-namespace]]
+            1. [[alphabetic-order]]
+            1. [[natural-order]]
+            1. [[correct-casing]]
+            1. [[no-aliases]]
+            1. [[prepost-trigger-defined]]
+            1. [[no-unix-double-ampersand]]
+            1. [[no-unix-single-ampersand]]
     1. [[Best practices]]
 1. [[The scriptlint CLI]]
     1. [[Installation]]
