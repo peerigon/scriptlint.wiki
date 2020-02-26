@@ -29,7 +29,7 @@ With a combination of both the CLI command flags take precedence!
 
 #### `strict`
 
-This defines what set of rules will be used. Non-strict means minimum rules, `"strict": true` uses all of the default rules available. See [here](https://github.com/peerigon/scriptlint/wiki/The-scriptlint-%22standard%22) for in depth explanation for each rule.
+This defines what set of rules will be used. `"strict": false` means enabling the minimum ruleset, while `"strict": true` uses all of the rules available with their default values. See [here](https://github.com/peerigon/scriptlint/wiki/The-scriptlint-%22standard%22) for an in-depth explanation of each rule.
 
 #### `rules`
 

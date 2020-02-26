@@ -4,7 +4,7 @@ This rule is fixable ✓
 
 ## Why?/How?/Examples
 
-Alphabetically ordered lists make it easier to find a specific script, especially for bigger amounts of scripts. Look at this project's scripts (at the time of writing) and it becomes obvious:
+Alphabetically ordered lists make it easier to find a specific script, especially with larger numbers of scripts. Look at this project's scripts (at the time of writing) and it becomes obvious:
 
 ```
 {

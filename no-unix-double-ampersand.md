@@ -18,6 +18,8 @@ yields
 
 `Use of unix double ampersand (&&) in script 'build' is not allowed, consider using npm-run-all/run-s (no-unix-double-ampersand)`
 
+## Solution
+
 Use [npm-run-all](https://www.npmjs.com/package/npm-run-all):
 
 ```

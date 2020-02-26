@@ -11,5 +11,3 @@ Consistently use `camelCase`! Since npm does it, we should do it as well:
 - `test-unit` ✖︎
 - `lint_fix` ✖︎
 
-## Examples
-

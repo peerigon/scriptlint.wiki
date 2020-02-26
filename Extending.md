@@ -6,17 +6,17 @@ You can add custom rule implementations in your config. `customRules` is an arra
 	// your custom rule's name
 	name: string,
 	
-	// is the rule looking at an individual script or the whole scripts object
+	// is the rule looking at an individual script or the whole scripts object?
 	isObjectRule: boolean,
 	
 	// the error message if the validation fails for this rule, uses template tags {{name}} (and {{names}} for object rules)
 	message: string,
 	
 	// the validation function for the rule
-	// for object rules it returns the failing scripts on fail
-	// if isObjectRule === true: (scripts: Object) => true | Array<string>
+	// for object rules it returns the guilty scripts on validation failure
+	// meaning: if isObjectRule === true: (scripts: Object) => true | Array<string>
 	// for script rules it returns true or false
-	// if isObjectRule === false: (key: string, script: string, scripts: Object) => boolean
+	// meaning: if isObjectRule === false: (key: string, script: string, scripts: Object) => boolean
 	validate: function
 	
 	// if the problem is autofixable, provide a fix function here
@@ -26,7 +26,7 @@ You can add custom rule implementations in your config. `customRules` is an arra
 }
 ```
 
-As a speaking example here's a custom config (`.scriptlintrc.js`) to override the `camelCase` rule and replace it with a `kebab-case` one:
+As an example here's a custom config (`.scriptlintrc.js`) to override the `camelCase` rule and replace it with a `kebab-case` one:
 
 ```js
 module.exports = {

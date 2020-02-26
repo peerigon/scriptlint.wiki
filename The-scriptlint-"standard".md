@@ -1,4 +1,4 @@
-We're using the word "standard" in quotes, because it is a rather big word for something so simple: there are two stages of rules: a default, minimum one and a strict one. If you chose to use [[the scriptlint CLI]] package, this is reflected in the `strict`/`--strict` option. The default rules should be relatively easy to satisfy and don't require a lot of changes to get your project up to standard.
+We're using the word "standard" in quotes, because it is a rather big word for something so simple: there are two stages of rules: a default, minimum one and a strict one. If you choose to use [[the scriptlint CLI]] package, this is reflected in the `strict`/`--strict` option. The default rules should be relatively easy to fulfil and don't require many changes to get your project up to this standard.
 
 Additionally we have a set of best practices, documented here, but not enforced in the CLI package.
 

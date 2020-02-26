@@ -4,7 +4,7 @@ This rule is not fixable ✖︎
 
 ## Why?
 
-`package.json` script hooks are scripts, that are automatically triggered before or after other scripts. Here, the project is built before publishing it on npm, yet before that, the build directory is cleared:
+`package.json` script hooks are scripts that are automatically triggered before or after other scripts. Here, the project is built before publishing it on npm, yet before that, the build directory is cleared:
 
 ```json
 {

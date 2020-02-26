@@ -18,6 +18,8 @@ yields
 
 `Use of unix single ampersand (&) in script 'dev:watch' is not allowed, consider using npm-run-all/run-p (no-unix-single-ampersand)`
 
+## Solution
+
 Use [npm-run-all](https://www.npmjs.com/package/npm-run-all):
 
 ```

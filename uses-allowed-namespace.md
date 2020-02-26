@@ -4,7 +4,7 @@ This rule is fixable ✓
 
 ## Why?
 
-Using namespaced script names improves readability and makes purposes more obvious.
+Using namespaced script names improves readability and makes the intent more obvious.
 
 ## How?
 
