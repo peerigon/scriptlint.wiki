@@ -36,6 +36,7 @@ To better signify, what purpose a script has, prefix it with one of these catego
 - `build`
 - `dev`
 - `format`
+- `lint`
 - `other`
 - `report`
 - `setup`
