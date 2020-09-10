@@ -4,11 +4,11 @@ scriptlint on npm is released automatically using [semantic-release](https://git
 
 ## local dev
 
-- `yarn install`
-- `yarn build`
-- `yarn link`
-- `yarn dev`
-- in another project `yarn link "scriptlint"`
+- `npm install`
+- `npm run build`
+- `npm link`
+- `npm run dev`
+- in another project `npm link "scriptlint"`
 - in that project's `package.json`:
 
 ```
@@ -19,4 +19,4 @@ scriptlint on npm is released automatically using [semantic-release](https://git
   },
 ```
 
-Then run with `yarn test:lint:scripts` to see the problems in that project's package scripts.
+Then run with `npm run test:lint:scripts` to see the problems in that project's package scripts.
