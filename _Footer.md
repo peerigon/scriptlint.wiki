@@ -10,12 +10,13 @@
         1. Strict rules
             1. [[uses-allowed-namespace]]
             1. [[alphabetic-order]]
-            1. [[natural-order]]
             1. [[correct-casing]]
             1. [[no-aliases]]
             1. [[prepost-trigger-defined]]
             1. [[no-unix-double-ampersand]]
             1. [[no-unix-single-ampersand]]
+        1. Optional rules
+            1. [[natural-order]]
     1. [[Best practices]]
 1. The scriptlint CLI
     1. [[Installation]]
