@@ -38,11 +38,14 @@ You should not leave that in your scripts. Usually, any project has at least one
 
 1. [[uses-allowed-namespace]]
 1. [[alphabetic-order]]
-1. [[natural-order]]
 1. [[correct-casing]]
 1. [[no-aliases]]
 1. [[prepost-trigger-defined]]
 1. [[no-unix-double-ampersand]]
 1. [[no-unix-single-ampersand]]
+
+## Optional rules
+
+These rules are neither minimum nor strict and therefore must be explicitly enabled in the config. See [[natural-order]] for an example.
 
 ## [[Best practices]]
