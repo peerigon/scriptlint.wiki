@@ -1,6 +1,7 @@
 # natural-order
 
-This rule is fixable ✓
+This rule is fixable ✓  
+This rule is optional!
 
 ## Why?/How?/Examples
 
@@ -21,5 +22,19 @@ Scripts can be sorted in what we consider a "natural order", so `pre*`/`post*` h
 	"update": "foo",
 	"update:dependencies": "updtr",
 	"update:typings": "something"
+}
+```
+
+## Important 🚨
+
+For this optional rule to work, you must turn it on and disable alphabetic-order in your config:
+
+```
+{
+	"strict": true,
+	"rules": {
+		"alphabetic-order": false,
+		"natural-order": true
+	}
 }
 ```
