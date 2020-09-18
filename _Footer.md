@@ -10,6 +10,7 @@
         1. Strict rules
             1. [[uses-allowed-namespace]]
             1. [[alphabetic-order]]
+            1. [[natural-order]]
             1. [[correct-casing]]
             1. [[no-aliases]]
             1. [[prepost-trigger-defined]]
