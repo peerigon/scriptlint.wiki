@@ -39,6 +39,7 @@ To better signify, what purpose a script has, prefix it with one of these catego
 - `lint`
 - `other`
 - `report`
+- `script`
 - `setup`
 - `start`
 - `test`
